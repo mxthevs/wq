@@ -17,3 +17,6 @@ overrides:
   # Its version 6 needs domutils 3, which has denial-of-service advisories fixed only in 4.1.0
   # (GHSA-42h4-gpjh-8xhf, GHSA-67qx-9g9r-35qr and others). Used by astro > svgo, at build time.
   css-select: ^7.0.0
+  # miniflare (wrangler's local runtime) pins exactly 8.23.1, which has denial-of-service advisories
+  # fixed only in 8.23.4 (GHSA-8862-65x6-997w, GHSA-25qv-j4h4-x525 and others).
+  ws: ^8.23.4
